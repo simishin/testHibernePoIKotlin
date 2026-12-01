@@ -54,6 +54,7 @@ class ConnectSecDBase {//ConnectSecDBase
                     password = props.getProperty("password","")
                     url = props.getProperty("url","")
                 }
+
             } catch (e: IOException) { e.printStackTrace() }
             println("Connect set:$typeBase $username:$password > $url")
             return typeBase>=0 && !username.isEmpty() && !password.isEmpty() && !url.isEmpty()
